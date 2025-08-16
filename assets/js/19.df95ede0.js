@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[19],{314:function(t,n,s){},328:function(t,n,s){"use strict";s(314)},336:function(t,n,s){"use strict";s.r(n);var e={},i=(s(328),s(27)),c=Object(i.a)(e,(function(){var t=this.$createElement;return(this._self._c||t)("div",{staticClass:"text"},[this._v("\n  卡片1\n")])}),[],!1,null,null,null);n.default=c.exports}}]);
